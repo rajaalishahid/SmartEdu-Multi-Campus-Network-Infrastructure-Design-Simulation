@@ -1,5 +1,7 @@
 # SmartEdu — Multi-Campus Network Infrastructure Design and Simulation
 
+**Portfolio focus:** Network topology, IP addressing and routing simulation.
+
 ## Overview
 
 An academic computer networks project focused on designing and simulating a multi-campus network using Cisco Packet Tracer.
